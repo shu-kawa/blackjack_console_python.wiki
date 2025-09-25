@@ -58,4 +58,4 @@ git switch <ブランチ名>
 ## 次の手順
 
 Gitのインストールが完了したら、次はGitHubアカウントを作成しましょう。  
-[次のページ](4_CreateGitHubAccount.md)に進んでください。
+[次のページ](4_CreateGitHubAccount)に進んでください。
