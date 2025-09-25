@@ -16,7 +16,7 @@ Fork（フォーク）とは、他人のリポジトリを自分のGitHubアカ�
 
 2. 画面右上の「Fork」ボタンをクリックします。
 
-![fork手順1](image\ForkToMyRepository1.png)
+![fork手順1](image/ForkToMyRepository1.png)
 
 3. Ownerは前の手順で登録したアカウント名が表示されていればOK。
 
@@ -24,7 +24,7 @@ Fork（フォーク）とは、他人のリポジトリを自分のGitHubアカ�
 
 5. 「Create fork」をクリックして完了です。
 
-![fork手順2](image\ForkToMyRepository2.png)
+![fork手順2](image/ForkToMyRepository2.png)
 
 ## Forkしたリポジトリの確認
 
@@ -32,7 +32,7 @@ Fork完了後、 __自分のGitHubアカウント配下に__
 `[自分のGitHubID]/blackjack_console_python`リポジトリが作成されます。  
 リポジトリ名の下には`forked from shu-kawa/blackjack_console_python`と表示されます。
 
-![fork手順3](image\ForkToMyRepository3.png)
+![fork手順3](image/ForkToMyRepository3.png)
 
 これで作成したリポジトリは自分の物になりました！！  
 つまりfork元に何の影響も迷惑もかけずに、好き勝手ソースを弄ることができるようになったということです。

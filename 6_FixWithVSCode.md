@@ -11,10 +11,10 @@
 
 ### GitHubでメールアドレスを確認する
 GitHubの右上のプロフィールアイコンをクリックし、`Settings`を選択します。
-![メールアドレス設定](image\FixWithVSCode14.png)  
+![メールアドレス設定](image/FixWithVSCode14.png)  
 
 次に、`Emails`を選択するとメールアドレスが確認できます。
-![メールアドレス確認](image\FixWithVSCode15.png)
+![メールアドレス確認](image/FixWithVSCode15.png)
 画像にある`25877273+[アカウント名]@users.noreply.github.com`の部分がダミーアドレスですので、コピーしてください。  
 画像には載っていませんが、ついでに下の方にある`Keep my email addresses private`をOnにしておくことを推奨します。
 
@@ -31,7 +31,7 @@ git config --global user.email "[ダミーアドレス]"
 `Code` > `Local` > `HTTPS` からリンクをコピーしてください。  
 今回の場合`https://github.com/[自分のアカウントID]/blackjack_console_python.git`となります。
 
-![clone手順1](image\FixWithVSCode01.png)
+![clone手順1](image/FixWithVSCode01.png)
 
 ※注意点：今回は練習のためHTTPSを使用しますが、  
 __業務利用など、セキュリティを重視する場合はSSHを利用する__ ことを推奨します。
@@ -43,16 +43,16 @@ GitHub上のデータをそれぞれの作業者がクローンすることで�
 
 新規ウィンドウを開くと、以下のような画面が表示されますので、  
 `リポジトリの複製` > `GitHubから複製` の順に選択していきます。
-![clone手順2](image\FixWithVSCode02.png)
+![clone手順2](image/FixWithVSCode02.png)
 
 リポジトリ名にはコピーしたURLを入力します。  
 
 最後に、ローカルの保存先を選択します。  
 ※画像ではフォルダが作成されていますが、作成しなくても問題ありません。
-![clone手順3](image\FixWithVSCode03.png)
+![clone手順3](image/FixWithVSCode03.png)
 
 これでローカルにリポジトリのコピーが作成されました。
-![clone手順4](image\FixWithVSCode04.png)
+![clone手順4](image/FixWithVSCode04.png)
 
 ## VSCodeでソースコードを実行する
 
@@ -78,31 +78,31 @@ ctrl + Sの保存とは異なり、コミットは履歴として残すことが
 コミットは以下の手順で行います。
 
 1. 画面左のソース管理アイコンをクリックします。
-![fix手順1](image\FixWithVSCode05.png)  
+![fix手順1](image/FixWithVSCode05.png)  
 
 2. 変更内容が表示されるので、問題なければ`+`アイコンをクリックしてステージングします。  
 ※ステージングとは、どのファイルをコミットするかを選択することです。ステージングしなかったファイルはコミットされません。  
-![fix手順2](image\FixWithVSCode06.png)
+![fix手順2](image/FixWithVSCode06.png)
 　  
 ステージング後は以下のようになります。  
-![fix手順3](image\FixWithVSCode07.png)  
+![fix手順3](image/FixWithVSCode07.png)  
 
 3. コミットボタンを押して、コミット画面に遷移します。  
-![fix手順4](image\FixWithVSCode08.png)
+![fix手順4](image/FixWithVSCode08.png)
 4. コミットメッセージを入力します。  
 ※コミットメッセージには後日履歴を確認した時に分かるよう、変更した内容を簡単に記載してください。  
 `#`から始まる行はコメントのためコミットメッセージには反映されず、コメント以外の行がない場合はコミットがキャンセルされます。
-![fix手順5](image\FixWithVSCode09.png)
+![fix手順5](image/FixWithVSCode09.png)
 5. メッセージを保存して`COMMIT_EDITMSG`タブを閉じるとコミットが完了します。  
 赤枠部分にコミットメッセージが表示されていることが分かりますね。
-![fix手順6](image\FixWithVSCode10.png)
+![fix手順6](image/FixWithVSCode10.png)
 6. `変更の同期 1↑`をクリックし、自分のリモートリポジトリ（GitHubにあるリポジトリ）に修正内容を反映します。
-![fix手順7](image\FixWithVSCode11.png)
+![fix手順7](image/FixWithVSCode11.png)
 7. しばらくすると、GitHubの自分のリポジトリに修正内容が反映されます。  
 画像のようになれば反映されていますので、GitHub上で修正内容を確認してみてください。  
-![fix手順8](image\FixWithVSCode12.png)
+![fix手順8](image/FixWithVSCode12.png)
 8. 以上で修正内容のコミットとリモートリポジトリへの反映が完了しました。
-![fix手順9](image\FixWithVSCode13.png)
+![fix手順9](image/FixWithVSCode13.png)
 
 ## ポイント
 - Forkしたリポジトリは元のリポジトリとは独立して管理できます。

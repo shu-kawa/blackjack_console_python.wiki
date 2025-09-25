@@ -10,12 +10,12 @@
 登録方法は2通りあり、最も手っ取り早い方法は  
 「Continue with Google」で自身の持っているGoogleアカウントと紐づけることです。
 
-![アカウント登録1](image\CreateGitHubAccount1.png)
+![アカウント登録1](image/CreateGitHubAccount1.png)
 
 この方法の場合、アカウントの作成ができたら次のページに進んでいただいて構いません。  
 そうでない場合は以下の流れになります。
 
-![アカウント登録2](image\CreateGitHubAccount2.png)
+![アカウント登録2](image/CreateGitHubAccount2.png)
 
 1. メールアドレスを入力します
 2. パスワードを設定します  

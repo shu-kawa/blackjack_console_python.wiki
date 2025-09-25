@@ -5,9 +5,9 @@
 
 1. GitHubの自分のリポジトリにアクセスします。  
 2. `Contribute` > `Open pull request`をクリックします。　　
-![pull手順1](image\PullRequest01.png)
+![pull手順1](image/PullRequest01.png)
 3. `base repository`がfork元のリポジトリ（つまり川村のリポジトリ）、`head repository`が自分のリポジトリになっていることを確認します。  
-![pull手順2](image\PullRequest02.png)
+![pull手順2](image/PullRequest02.png)
 4. `compare`が自分の修正したブランチ（通常は`main`）になっていることを確認します。
 5. titleとdescriptionを入力し、`Create pull request`ボタンをクリックします。  
 
@@ -16,7 +16,7 @@
 これでプルリクエストが作成されました。  
 川村に通知が届きますので、内容を確認して問題なければマージ（取り込み）されます。
 プルリクエストの状況は、`Pull requests`タブで確認できます。
-![pull手順3](image\PullRequest03.png)
+![pull手順3](image/PullRequest03.png)
 
 ## 注意点
 
